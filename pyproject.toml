@@ -6,7 +6,7 @@ build-backend = "uv_build"
 name = "agents.fun"
 version = "0.1.0"
 description = ""
-requires-python = ">=3.10,<3.15"
+requires-python = ">=3.11,<3.15"
 readme = "README.md"
 license = "Apache-2.0"
 dependencies = [
@@ -52,7 +52,7 @@ dependencies = [
     "tiktoken==0.12.0",
     "httpx==0.28.1",
     "pydantic>=2.0.0,<3.0.0",
-    "pillow==12.2.0",
+    "pillow==13.0.0",
     # kv_store connection (pulled in as a transitive of delivery_rate_abci
     # under mech v0.34.4 / OA 0.21.26) imports peewee at module level.
     # Version tracks the connection's own dependencies pin.

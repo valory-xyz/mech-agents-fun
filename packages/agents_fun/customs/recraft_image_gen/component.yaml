@@ -15,7 +15,7 @@ entry_point: recraft_image_gen.py
 callable: run
 dependencies:
   pillow:
-    version: ==12.2.0
+    version: ==13.0.0
   open-aea-cli-ipfs:
     version: ==2.2.10
   anthropic:
