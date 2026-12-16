@@ -18,7 +18,7 @@ dependencies:
     version: ==2.32.0
   google-api-core: {}
   pillow:
-    version: ==12.2.0
+    version: ==13.0.0
   open-aea-cli-ipfs:
     version: ==2.2.10
   anthropic:

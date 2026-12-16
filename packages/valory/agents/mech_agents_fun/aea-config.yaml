@@ -52,7 +52,7 @@ skills:
 - valory/transaction_settlement_abci:0.1.0:bafybeiamnm26osevzjawbjx3rabeibnbkptdckadlucz6ef5u4jtgtlzc4
 - valory/websocket_client:0.1.0:bafybeih6frksod5i3nuxhqqolkmswn64227a66hh6c7bqss6owiv6tmaaa
 customs:
-- agents_fun/google_image_gen:0.1.0:bafybeigzz5fadiowmzs44hvunvsixc6cgg7334rc267ycub5qlk5i3aaji
+- agents_fun/google_image_gen:0.1.0:bafybeiaukbv2zof2vyyr2bwutzicv4i45psl7ddrprwxy25q4gx7ut6cp4
 - agents_fun/short_maker:0.1.0:bafybeibi3c544qrj6zgjg7q4rfqy6ltud3al2ya5g62ohphxlaw222a6y4
 - agents_fun/stability_ai_request:0.1.0:bafybeiczw3vipbpoxewvywfdtpchlfjcovq6ve5vtijjgw7sjqxnpz4ffm
 - valory/superforcaster:0.1.0:bafybeiejv7y6kt2htfrxkqz5xqy5iqmfzv6witzw645mftg6twmkugwyqq
@@ -126,7 +126,7 @@ dependencies:
   pebble:
     version: <6,>=5.1
   pillow:
-    version: ==12.2.0
+    version: ==13.0.0
   prometheus_client:
     version: <0.24,>=0.23.1
   protobuf:
