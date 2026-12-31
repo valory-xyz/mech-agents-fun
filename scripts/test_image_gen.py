@@ -38,7 +38,6 @@ if __name__ == "__main__":
 
     # Get API key from environment variable
     gemini_api_key_str = os.getenv("GEMINI_API_KEY")
-    print(f"GEMINI_API_KEY from env: {gemini_api_key_str}")
     if not gemini_api_key_str:
         print("Error: GEMINI_API_KEY environment variable not set.")
         sys.exit(1)

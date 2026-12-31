@@ -56,7 +56,6 @@ if __name__ == "__main__":
 
     # Get API key from environment variable
     recraft_api_key = os.getenv("RECRAFT_API_KEY")
-    print(f"recraft_api_key: {recraft_api_key}")
     if not recraft_api_key:
         print("Error: RECRAFT_API_KEY environment variable not set.")
         sys.exit(1)
