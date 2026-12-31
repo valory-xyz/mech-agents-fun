@@ -61,6 +61,7 @@ def test_script_output_omits_api_key(
     tool.run.return_value = (result, "prompt", None, None, None)
     monkeypatch.setitem(sys.modules, tool_module, tool)
     monkeypatch.setitem(sys.modules, KEYCHAIN_MODULE, MagicMock())
+    monkeypatch.setattr("dotenv.load_dotenv", lambda: None)
     monkeypatch.setenv(env_var, KEY_VALUE)
 
     runpy.run_path(str(SCRIPTS_DIR / script), run_name="__main__")
